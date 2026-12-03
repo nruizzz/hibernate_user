@@ -7,16 +7,19 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
+
 @Entity
-@Table(name = "esports")
+@Table(name = "deportes")
+
 public class Esport {
 
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "id")
-    private int id;
+@Id
+@GeneratedValue(strategy = GenerationType.IDENTITY)
+@Column(name = "cod")
 
-    @Column(name = "nom", nullable = false)
+    private int cod;
+
+    @Column(name = "nom")
     private String nom;
 
    
@@ -28,11 +31,11 @@ public class Esport {
 
     //Getters i Setters.
     public int getId() {
-        return id;
+        return cod;
     }
 
     public void setId(int id) {
-        this.id = id;
+        this.cod = id;
     }
 
     public String getNom() {

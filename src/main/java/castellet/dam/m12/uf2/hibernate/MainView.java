@@ -28,21 +28,22 @@ public class MainView {
     public User userForm() {
         System.out.println("\n\n-------------------------------\n");
         System.out.print("Nom de l'usuari': ");
-        scanner.nextLine(); // Limpiar buffer
+        scanner.nextLine();
         String name = scanner.nextLine();
         return new User(name);
     }
 
 
+
+
+
     
-
-
 
     public String askForUserName() {
                 System.out.println("\n\n-------------------------------\n");
 
         System.out.print("Nom de l'usuari' (cerca parcial): ");
-        scanner.nextLine(); // Limpiar buffer
+        scanner.nextLine();
         return scanner.nextLine();
     }
 
@@ -55,7 +56,7 @@ public class MainView {
         if (users.isEmpty()) {
             System.out.println("No es troben usuaris.");
         } else {
-            // Se invoca el método toString() de cada Athlete
+           
 
             System.out.println(users.toString());
         }

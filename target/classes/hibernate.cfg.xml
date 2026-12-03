@@ -1,21 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <hibernate-configuration>
     <session-factory>
-        <!-- Conexión a la base de datos -->
+       
         <property name="connection.driver_class">org.postgresql.Driver</property>
-        <property name="connection.url">jdbc:postgresql://localhost:5432/esports</property>        
+        <property name="connection.url">jdbc:postgresql://localhost:5432/postgres</property>        
         <property name="connection.username">admin@admin.com</property>
         <property name="connection.password">admin</property>
        
         <property name="hibernate.default_schema">public</property>
         <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
-        <property name="hbm2ddl.auto">update</property> <!-- create / create-drop / update -->
+        <property name="hbm2ddl.auto">update</property> 
         
-        <!-- Mostrar SQL en consola -->
         <property name="show_sql">false</property>
         <property name="format_sql">false</property>
         
-        <!-- Mapeo de las clases -->
+        <!-- Registre de les dues classes -->
         <mapping class="castellet.dam.m12.uf2.hibernate.Esport"/>
         <mapping class="castellet.dam.m12.uf2.hibernate.Atleta"/>
     </session-factory>

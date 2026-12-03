@@ -9,22 +9,25 @@ import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 
+
 @Entity 
 @Table(name = "deportistas") 
 public class Atleta {
 
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "cod")
+@Id
+@GeneratedValue(strategy = GenerationType.IDENTITY)
+@Column(name = "cod")
+
     private int cod;
 
-    @Column(name = "nombre", nullable = false)
+@Column(name = "nombre")
+
     private String nombre;
 
-    @ManyToOne
-    @JoinColumn(name = "cod_deporte") 
-    private Esport deporte;
+@ManyToOne
+@JoinColumn(name = "cod_deporte") 
 
+    private Esport deporte;
    
     public Atleta() {}
 
